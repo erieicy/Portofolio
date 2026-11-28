@@ -1,74 +1,401 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website personal Emmanuel Ricky S - pelajar yang belajar membuat website dengan HTML, CSS, dan JavaScript.">
     <link rel="stylesheet" href="style.css">
-    <title>PERSONAL SAYA</title>
+    <title>My Personal | Emmanuel Ricky S</title>
 </head>
 
 <body>
     <!-- Navigation Bar -->
-    <div class="a-navbar">
-        <li class="navbar-personal">MY PERSONAL</li>
-        <ul>
-            <li class="b-navbar active">
-                <a href="index.html">Home</a>
-            </li>
-            <li class="b-navbar">
-                <a href="about.html">About</a>
-            </li>
-            <li class="b-navbar">
-                <a href="contact.html">Contact</a>
-            </li>
-        </ul>
-        <button class="hamburger" id="menuBtn">
+    <header class="a-navbar">
+        <a href="#home" class="navbar-personal">
+            <span></span>
+            MY PERSONAL
+        </a>
+
+        <nav class="nav-links" aria-label="Navigasi utama">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#projects" class="nav-link">Project</a>
+            <a href="#memory" class="nav-link">Memory</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <button class="hamburger" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="sideMenu">
             <span></span>
             <span></span>
             <span></span>
         </button>
-    </div>
-    
-    <!-- Side Menu -->
-    <div class="side-menu" id="sideMenu">
-        <button class="close-btn" id="closeBtn">&times;</button>
+    </header>
+
+    <!-- Side Menu (tampilan HP) -->
+    <div class="side-menu-backdrop" id="menuBackdrop"></div>
+    <aside class="side-menu" id="sideMenu" aria-hidden="true">
+        <button class="close-btn" id="closeBtn" aria-label="Tutup menu">&times;</button>
         <div class="user-info">
-            <strong>Akun Saya</strong>
+            <strong>Emmanuel Ricky S.</strong>
+            <small>Personal Website</small>
         </div>
         <ul>
-            <li><a href="#">Profil</a></li>
-            <li><a href="#">Riwayat</a></li>
-            <li><a href="#">Pengaturan</a></li>
-            <li><a href="#">Keluar</a></li>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Project</a></li>
+            <li><a href="#memory">Memory</a></li>
+            <li><a href="#contact">Contact</a></li>
         </ul>
+    </aside>
+
+    <main>
+        <!-- HOME -->
+        <section class="content hero-section" id="home">
+            <div class="glass-card hero-card reveal">
+                <div class="hero-text">
+                    <span class="kicker">Halo, saya</span>
+                    <h1 class="hero-title">Emmanuel <span class="grad-text">Ricky S.</span></h1>
+                    <p class="hero-role">Web Learner &bull; Front-End Pemula</p>
+                    <p class="hero-subtitle">
+                        Saya pelajar yang suka membangun website sederhana dengan HTML, CSS, dan
+                        JavaScript &mdash; belajar langkah demi langkah lewat proyek nyata.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#about" class="btn-primary">Tentang Saya</a>
+                    </div>
+                    <div class="social-icon-row">
+                        <a href="https://github.com/erieicy" class="social-circle-btn" aria-label="GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.98 10.98 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/erieiicy/" class="social-circle-btn" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                                <circle cx="12" cy="12" r="4"></circle>
+                                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/emmanuel-ricky-subiyanto-30952344a/" class="social-circle-btn" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M4.98 3.5A2.48 2.48 0 0 0 2.5 6a2.48 2.48 0 0 0 2.48 2.5A2.48 2.48 0 0 0 7.46 6 2.48 2.48 0 0 0 4.98 3.5ZM3 9.5h4v11.5H3V9.5Zm7 0h3.8v1.57h.05c.53-1 1.82-2.07 3.75-2.07 4 0 4.74 2.63 4.74 6.05V21h-4v-5.26c0-1.25-.02-2.86-1.74-2.86-1.75 0-2.02 1.37-2.02 2.77V21h-4V9.5Z"/>
+                            </svg>
+                        </a>
+                        <a href="https://t.me/Erieii" class="social-circle-btn" aria-label="Telegram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="stacked-photo-wrap">
+                        <div class="photo-layer photo-layer-back-2"></div>
+                        <div class="photo-layer photo-layer-back-1"></div>
+                        <div class="photo-card-front">
+                            <img id="profilePhoto" src="picture/profil.jpeg" alt="Foto Emmanuel Ricky S">
+                        </div>
+                    </div>
+                    <span class="float-chip chip-html">HTML</span>
+
+                    <!-- Logo tools-->
+                    <span class="float-chip chip-tool chip-vscode" title="Visual Studio Code">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path d="M23.15 2.587L18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448v10.896z"/>
+                        </svg>
+                        VS Code
+                    </span>
+
+                    <span class="float-chip chip-tool chip-js">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/>
+                        </svg>
+                        JavaScript
+                    </span>
+
+                    <span class="float-chip chip-tool chip-php">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path d="M7.01 10.207h-.944l-.515 2.648h.838c.556 0 .97-.105 1.242-.314.272-.21.455-.559.55-1.049.092-.47.05-.802-.124-.995-.175-.193-.523-.29-1.047-.29zM12 5.688C5.373 5.688 0 8.514 0 12s5.373 6.313 12 6.313S24 15.486 24 12c0-3.486-5.373-6.312-12-6.312zm-3.26 7.451c-.261.25-.575.438-.917.551-.336.108-.765.164-1.285.164H5.357l-.327 1.681H3.652l1.23-6.326h2.65c.797 0 1.378.209 1.744.628.366.418.476 1.002.33 1.752a2.836 2.836 0 0 1-.305.847c-.143.255-.33.49-.561.703zm4.024.715l.543-2.799c.063-.318.039-.536-.068-.651-.107-.116-.336-.174-.687-.174H11.46l-.704 3.625H9.388l1.23-6.327h1.367l-.327 1.682h1.218c.767 0 1.295.134 1.586.401s.378.7.263 1.299l-.572 2.944h-1.389zm7.597-2.265a2.782 2.782 0 0 1-.305.847c-.143.255-.33.49-.561.703a2.44 2.44 0 0 1-.917.551c-.336.108-.765.164-1.286.164h-1.18l-.327 1.682h-1.378l1.23-6.326h2.649c.797 0 1.378.209 1.744.628.366.417.477 1.001.331 1.751zM17.766 10.207h-.943l-.516 2.648h.838c.557 0 .971-.105 1.242-.314.272-.21.455-.559.551-1.049.092-.47.049-.802-.125-.995s-.524-.29-1.047-.29z"/>
+                        </svg>
+                        PHP
+                    </span>
+
+                    <span class="float-chip chip-css">CSS</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="content-2" id="about">
+            <div class="section-header reveal">
+                <span class="kicker">Kenali saya</span>
+                <h2>Tentang Saya</h2>
+                <p>Sedikit perkenalan tentang diri saya dan hal yang sedang saya pelajari.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="glass-card about-main reveal">
+                    <h3 class="about-name">Emmanuel Ricky S.</h3>
+                    <p class="bio-box">
+                        <span id="typewriterText" data-text="Saya adalah pelajar yang tertarik pada pemrograman web dan desain antarmuka. Saya suka membangun website sederhana menggunakan HTML, CSS, JavaScript, maupun PHP untuk terus belajar dan berkarya.">Saya adalah pelajar yang tertarik pada pemrograman web dan desain antarmuka. Saya suka membangun website sederhana menggunakan HTML, CSS, dan JavaScript untuk terus belajar dan berkarya.</span><span class="typewriter-cursor" aria-hidden="true"></span>
+                    </p>
+                    <div class="tag-list">
+                        <span class="tag-item">HTML</span>
+                        <span class="tag-item">CSS</span>
+                        <span class="tag-item">JavaScript</span>
+                        <span class="tag-item">PHP</span>
+                    </div>
+                    <div class="about-actions">
+                        <a href="#projects" class="btn-secondary">Lihat Project</a>
+                    </div>
+                </div>
+
+                <div class="about-facts">
+                    <div class="glass-card fact-card reveal">
+                        <span class="fact-label">Fokus sekarang</span>
+                        <strong>Belajar Front-End</strong>
+                        <p>Merapikan tampilan, layout, dan interaksi sederhana dengan CSS &amp; JavaScript.</p>
+                    </div>
+                    <div class="glass-card fact-card reveal">
+                        <span class="fact-label">Sedang dipelajari</span>
+                        <strong>JavaScript DOM</strong>
+                        <p>Membuat menu geser, slider, dan animasi kecil agar halaman terasa hidup.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="content-2" id="projects">
+            <div class="section-header reveal">
+                <span class="kicker">Karya</span>
+                <h2>Projects</h2>
+                <p>Beberapa proyek latihan yang sudah saya kerjakan saat belajar membuat website.</p>
+            </div>
+
+            <!-- Featured Project -->
+            <article class="glass-card featured-card reveal">
+                <div>
+                    <div class="preview-stage">
+                        <div class="preview-slide active" data-preview-slide="0">
+                            <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="p1" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#e8f0ff"/>
+                                        <stop offset="100%" stop-color="#ffd6a5"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="640" height="360" fill="url(#p1)"/>
+                                <rect x="36" y="26" width="568" height="44" rx="10" fill="rgba(180,168,168,0.45)" stroke="#ffffff"/>
+                                <text x="60" y="54" fill="#2d2d2d" font-family="Arial, sans-serif" font-weight="700" font-size="18">MY PERSONAL</text>
+                                <rect x="130" y="110" width="380" height="165" rx="16" fill="rgba(255,255,255,0.68)" stroke="#ffffff"/>
+                                <text x="320" y="175" text-anchor="middle" fill="#2d2d2d" font-family="Arial, sans-serif" font-weight="700" font-size="22">Website Personal</text>
+                                <text x="320" y="205" text-anchor="middle" fill="#685e5e" font-family="Arial, sans-serif" font-size="14">Tampilan Beranda &amp; Navigasi Glassmorphism</text>
+                                <rect x="245" y="225" width="150" height="32" rx="8" fill="#946363"/>
+                                <text  x="320" y="246" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="700" font-size="13">Tentang Saya</text>
+                            </svg>
+                        </div>
+                        <div class="preview-slide" data-preview-slide="1">
+                            <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="640" height="360" fill="#f7ece1"/>
+                                <rect x="44" y="48" width="240" height="260" rx="16" fill="rgba(255,255,255,0.75)" stroke="#d9c6b8"/>
+                                <rect x="316" y="48" width="280" height="150" rx="16" fill="#946363"/>
+                                <rect x="316" y="216" width="280" height="92" rx="14" fill="rgba(255,255,255,0.75)" stroke="#d9c6b8"/>
+                                <text x="164" y="120" text-anchor="middle" fill="#2d2d2d" font-family="Arial, sans-serif" font-weight="700" font-size="20">Bagian About</text>
+                                <text x="456" y="128" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="700" font-size="18">Kartu Foto Bertumpuk</text>
+                                <text x="456" y="268" text-anchor="middle" fill="#685e5e" font-family="Arial, sans-serif" font-size="14">Bio Singkat Interaktif</text>
+                            </svg>
+                        </div>
+                        <div class="preview-slide" data-preview-slide="2">
+                            <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="640" height="360" fill="#e8f0ff"/>
+                                <rect x="215" y="28" width="210" height="304" rx="22" fill="#2d2d2d"/>
+                                <rect x="227" y="44" width="186" height="272" rx="14" fill="#ffd6a5"/>
+                                <rect x="243" y="64" width="154" height="32" rx="8" fill="rgba(255,255,255,0.75)"/>
+                                <rect x="243" y="112" width="154" height="90" rx="12" fill="rgba(255,255,255,0.75)"/>
+                                <rect x="243" y="216" width="154" height="74" rx="12" fill="rgba(148,99,99,0.9)"/>
+                                <text x="320" y="258" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="700" font-size="14">Tampilan Mobile</text>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="preview-thumbs">
+                        <button type="button" class="thumb-btn active" data-preview-btn="0">Beranda</button>
+                        <button type="button" class="thumb-btn" data-preview-btn="1">About</button>
+                        <button type="button" class="thumb-btn" data-preview-btn="2">Mobile</button>
+                    </div>
+                </div>
+
+                <div class="featured-info">
+                    <span class="featured-badge">&#9733; Featured Project</span>
+                    <h3>Website Personal</h3>
+                    <div class="project-category">Personal Portfolio</div>
+                    <p class="project-desc">
+                        Website profil pribadi dengan HTML, CSS glassmorphism, dan JavaScript murni.
+                        Semua bagian disatukan dalam satu halaman agar ringan dan responsif di semua ukuran layar.
+                    </p>
+                    <div class="tag-list">
+                        <span class="tag-item">HTML</span>
+                        <span class="tag-item">CSS</span>
+                        <span class="tag-item">JavaScript</span>
+                    </div>
+                    <div class="about-actions">
+                        <a href="#about" class="btn-primary">Lihat Profil</a>
+                        <a href="#contact" class="btn-secondary">Kontak</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Ganti foto (src), tag, dan tautan detail sesuai project kamu -->
+            <div class="project-grid">
+                <article class="glass-card project-card reveal">
+                    <div class="project-thumb"><img src="picture/Evoting.png" alt="Foto project 1"></div>
+                    <h3>E-Voting-OSIS</h3>
+                    <div class="project-category">Aplikasi Web</div>
+                    <p class="project-desc">
+                        Aplikasi pemilihan Ketua &amp; Wakil Ketua OSIS yang berjalan lokal di jaringan sekolah tanpa internet.
+                        Pemilih memakai token sekali pakai, dan suara tetap rahasia karena pilihan tidak ditautkan ke pemilih.
+                    </p>
+                    <div class="tag-list">
+                        <span class="tag-item">HTML</span>
+                        <span class="tag-item">CSS</span>
+                        <span class="tag-item">JavaScript</span>
+                        <span class="tag-item">PHP</span>
+                    </div>
+                    <a href="https://github.com/erieicy/E-Voting-OSIS" class="project-link" target="_blank" rel="noopener">Lihat Detail &rarr;</a>
+                </article>
+
+                <article class="glass-card project-card reveal">
+                    <div class="project-thumb"><img src="picture/Skyguard-IoT.png" alt="Foto project 2"></div>
+                    <h3>Skyguard-IoT</h3>
+                    <div class="project-category">IoT &middot; AI</div>
+                    <p class="project-desc">
+                        Jemuran otomatis berbasis IoT: ESP32 membaca sensor hujan dan cahaya, lalu ESP32-CAM dibantu AI
+                        membedakan sinar matahari asli dari lampu ruangan. Atap menutup sendiri saat hujan dan dashboard
+                        menampilkan data sensor.
+                    </p>
+                    <div class="tag-list">
+                        <span class="tag-item">HTML</span>
+                        <span class="tag-item">CSS</span>
+                        <span class="tag-item">JavaScript</span>
+                        <span class="tag-item">PHP</span>
+                        <span class="tag-item">Arduino</span>
+                    </div>
+                    <a href="https://github.com/erieicy/SkyGuard-IOT" class="project-link" target="_blank" rel="noopener">Lihat Detail &rarr;</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- MEMORY -->
+        <section class="content-2" id="memory">
+            <div class="section-header reveal">
+                <span class="kicker">Perjalanan</span>
+                <h2>Memory</h2>
+                <p>Dokumentasi singkat perjalanan belajar dan eksperimen coding.</p>
+            </div>
+
+            <div class="memory-deck-wrap reveal">
+                <div class="memory-deck" id="memoryDeck">
+                    <div class="memory-card pos-0"><img src="picture/coding1.png" alt="Foto memory 1"></div>
+                    <div class="memory-card pos-1"><img src="picture/coding2.JPG" alt="Foto memory 2"></div>
+                    <div class="memory-card pos-2"><img src="picture/coding3.png" alt="Foto memory 3"></div>
+                    <div class="memory-card pos-3"><img src="picture/coding4.jpeg" alt="Foto memory 4"></div>
+                </div>
+
+                <button type="button" class="deck-next-btn" id="memoryNextBtn" aria-label="Kartu berikutnya">&rsaquo;</button>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="content-2" id="contact">
+            <div class="glass-card contact-center reveal">
+                <span class="kicker">Mari terhubung</span>
+                <h2>Contact Me</h2>
+                <p>
+                    Jika ingin menyapa, berdiskusi soal belajar coding, atau berbagi masukan,
+                    Anda dapat menghubungi saya melalui email atau media sosial di bawah ini.
+                </p>
+
+                <a href="mailto:emmanuelrickys84@gmail.com" class="mail-card">
+                    <span class="mail-label">Email</span>
+                    <strong>emmanuelrickys84@gmail.com</strong>
+                </a>
+
+                <div class="social-icon-row">
+                    <a href="https://github.com/erieicy" class="social-circle-btn" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.98 10.98 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/erieiicy/" class="social-circle-btn" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/emmanuel-ricky-subiyanto-30952344a/" class="social-circle-btn" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M4.98 3.5A2.48 2.48 0 0 0 2.5 6a2.48 2.48 0 0 0 2.48 2.5A2.48 2.48 0 0 0 7.46 6 2.48 2.48 0 0 0 4.98 3.5ZM3 9.5h4v11.5H3V9.5Zm7 0h3.8v1.57h.05c.53-1 1.82-2.07 3.75-2.07 4 0 4.74 2.63 4.74 6.05V21h-4v-5.26c0-1.25-.02-2.86-1.74-2.86-1.75 0-2.02 1.37-2.02 2.77V21h-4V9.5Z"/>
+                        </svg>
+                    </a>
+                     <a href="https://t.me/Erieii" class="social-circle-btn" aria-label="Telegram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- LEGAL: tanpa JavaScript tampil biasa, dengan JavaScript jadi card yang muncul saat ditekan -->
+    <div class="legal-modal" id="legalModal">
+        <div class="legal-backdrop" data-legal-close></div>
+
+        <article class="glass-card legal-card" id="license" tabindex="-1" aria-labelledby="licenseTitle">
+            <button type="button" class="legal-close" data-legal-close aria-label="Tutup">&times;</button>
+            <span class="kicker">Informasi</span>
+            <h2 id="licenseTitle">License</h2>
+            <p>
+                Website ini dibuat oleh Emmanuel Ricky S untuk portofolio pribadi dan bebas dilihat sebagai
+                bahan belajar. Ikon logo teknologi diambil dari Simple Icons dan tetap milik pemilik mereknya.
+            </p>
+        </article>
+
+        <article class="glass-card legal-card" id="privacy" tabindex="-1" aria-labelledby="privacyTitle">
+            <button type="button" class="legal-close" data-legal-close aria-label="Tutup">&times;</button>
+            <span class="kicker">Informasi</span>
+            <h2 id="privacyTitle">Privacy Policy</h2>
+            <p>
+                Website ini tidak mengumpulkan data pribadi, tidak memakai cookie, dan tidak memasang pelacak.
+                Pesan hanya terkirim kalau kamu sendiri membuka email atau media sosial yang tertera.
+            </p>
+        </article>
+
+        <article class="glass-card legal-card" id="terms" tabindex="-1" aria-labelledby="termsTitle">
+            <button type="button" class="legal-close" data-legal-close aria-label="Tutup">&times;</button>
+            <span class="kicker">Informasi</span>
+            <h2 id="termsTitle">Terms of Service</h2>
+            <p>
+                Isi website boleh dilihat dan dijadikan referensi belajar. Foto, nama, dan hasil proyek di
+                dalamnya jangan dipakai ulang untuk keperluan komersial tanpa izin pemiliknya.
+            </p>
+        </article>
     </div>
-    
-    <!-- Content Area -->
-    <main class="content">
-        <h1>SELAMAT DATANG </h1>
-        <H1>DI BERANDA SAYA</h1>
-            <p class="content-a">ini adalah bagian beranda saya.</p>
-            <p class="content-a">ini dibuat dengan HTML dan CSS simple.</p>
-            <p class="content-a">Dibuat oleh orang yang masih belajar, jadi mohon maaf jika ada kesalahan.</p>
-    </main>
-
-    <!-- content 2 area -->
-    <main class="content"> 
-        <h1> INI ADALAH</h1>
-        <h1>ISI BAGIAN CONTENT</h1>
-            <p class="content-b"> </p>
-    </main>
-
 
     <!-- FOOTER -->
     <footer class="footer">
-        <div class="footer-copy">COPYRIGHT &copy; 2026 My Personal Website. All rights reserved.</div>
+        <div class="footer-copy">&copy; 2026 Emmanuel Ricky S. All Rights Reserved.</div>
         <div class="footer-bottom">
-            <a href="##license" class="footer-license">&reg; License information</a>
-            <a href="#privacy" class="footer-privacy"> &#9776; Privacy Policy</a>
-            <a href="#terms" class="footer-terms"> &#9776; Terms of Service</a>
+            <a href="#license" class="footer-license">&reg; License information</a>
+            <a href="#privacy" class="footer-privacy">&#9776;Privacy Policy</a>
+            <a href="#terms" class="footer-terms">&#9776;Terms of Service</a>
         </div>
     </footer>
-    <script src="script.js"></script>
+
+    <script src="script.js?v=5"></script>
 </body>
 </html>
