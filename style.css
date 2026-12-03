@@ -50,35 +50,15 @@ body {
 /* Aksen latar lembut */
 body::before,
 body::after {
-    content: "";
-    position: fixed;
-    z-index: 0;
-    border-radius: 50%;
-    filter: blur(10px);
-    pointer-events: none;
+    content: none;
 }
 
 body::before {
-    width: 42vw;
-    height: 42vw;
-    top: -14vw;
-    right: -10vw;
-    background: radial-gradient(circle, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0) 70%);
-    animation: drift 18s ease-in-out infinite alternate;
+    display: none;
 }
 
 body::after {
-    width: 34vw;
-    height: 34vw;
-    bottom: -12vw;
-    left: -8vw;
-    background: radial-gradient(circle, rgba(148, 99, 99, 0.22), rgba(148, 99, 99, 0) 70%);
-    animation: drift 22s ease-in-out infinite alternate-reverse;
-}
-
-@keyframes drift {
-    from { transform: translate3d(0, 0, 0) scale(1); }
-    to   { transform: translate3d(-3vw, 3vw, 0) scale(1.08); }
+    display: none;
 }
 
 main {
@@ -108,21 +88,15 @@ svg {
     border-radius: 16px;
     border: 1px solid rgba(255, 255, 255, 0.5);
     background: rgba(240, 236, 236, 0.66);
-    backdrop-filter: blur(16px) saturate(150%);
-    -webkit-backdrop-filter: blur(16px) saturate(150%);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
     box-shadow: var(--shadow-sm);
-    transition: background-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
-    animation: navbar-entrance 0.7s var(--ease-out) forwards;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .a-navbar.scrolled {
     background: rgba(248, 245, 245, 0.92);
     box-shadow: 0 14px 32px rgba(0, 0, 0, 0.16);
-}
-
-@keyframes navbar-entrance {
-    from { opacity: 0; transform: translateY(-14px); }
-    to   { opacity: 1; transform: translateY(0); }
 }
 
 .navbar-personal {
@@ -237,7 +211,7 @@ svg {
     inset: 0;
     z-index: 900;
     background: rgba(45, 45, 45, 0.35);
-    backdrop-filter: blur(2px);
+    backdrop-filter: none;
     opacity: 0;
     visibility: hidden;
     transition: opacity 0.3s ease, visibility 0.3s ease;
@@ -350,9 +324,9 @@ svg {
 }
 
 .glass-card {
-    background: linear-gradient(135deg, rgba(255, 255, 255, 0.62) 0%, rgba(180, 168, 168, 0.24) 100%);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
     border: 1px solid rgba(255, 255, 255, 0.6);
     box-shadow: var(--shadow-md);
     border-radius: var(--radius);
@@ -580,7 +554,7 @@ svg {
     font-weight: 800;
     letter-spacing: 0.04em;
     color: var(--accent-dark);
-    animation: float-y 4.5s ease-in-out infinite;
+    animation: none;
 }
 
 /* Chip berikon: gaya sama seperti chip HTML/CSS/JavaScript */
@@ -603,11 +577,6 @@ svg {
 .chip-js { top: 46%; left: -14px; fill: #b89600; animation-delay: 1.6s; }
 .chip-php { top: 68%; right: -16px; fill: #777bb4; animation-delay: 1.2s; }
 .chip-css { bottom: 26px; left: -18px; animation-delay: 0.8s; }
-
-@keyframes float-y {
-    0%, 100% { transform: translateY(0); }
-    50%      { transform: translateY(-8px); }
-}
 
 /* =========================
    JUDUL SECTION
@@ -1118,7 +1087,7 @@ svg {
     inset: 0;
     display: block;
     background: rgba(24, 18, 16, 0.45);
-    backdrop-filter: blur(3px);
+    backdrop-filter: none;
 }
 
 .legal-card h2 {
@@ -1215,13 +1184,14 @@ svg {
    ========================= */
 .js .reveal {
     opacity: 0;
-    translate: 0 22px;
-    transition: opacity 0.7s ease, translate 0.7s var(--ease-out);
+    transform: translateY(16px);
+    translate: none;
+    transition: opacity 0.45s ease, transform 0.45s var(--ease-out);
 }
 
 .js .reveal.in-view {
     opacity: 1;
-    translate: 0 0;
+    transform: translateY(0);
 }
 
 /* =========================
@@ -1366,6 +1336,7 @@ svg {
 
     .js .reveal {
         opacity: 1;
+        transform: none;
         translate: none;
     }
 }

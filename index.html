@@ -94,7 +94,7 @@
                         <div class="photo-layer photo-layer-back-2"></div>
                         <div class="photo-layer photo-layer-back-1"></div>
                         <div class="photo-card-front">
-                            <img id="profilePhoto" src="picture/profil.jpeg" alt="Foto Emmanuel Ricky S">
+                            <img id="profilePhoto" src="picture/profil.jpeg" alt="Foto Emmanuel Ricky S" decoding="async" fetchpriority="high">
                         </div>
                     </div>
                     <span class="float-chip chip-html">HTML</span>
@@ -138,7 +138,7 @@
                 <div class="glass-card about-main reveal">
                     <h3 class="about-name">Emmanuel Ricky S.</h3>
                     <p class="bio-box">
-                        <span id="typewriterText" data-text="Saya adalah pelajar yang tertarik pada pemrograman web dan desain antarmuka. Saya suka membangun website sederhana menggunakan HTML, CSS, JavaScript, maupun PHP untuk terus belajar dan berkarya.">Saya adalah pelajar yang tertarik pada pemrograman web dan desain antarmuka. Saya suka membangun website sederhana menggunakan HTML, CSS, dan JavaScript untuk terus belajar dan berkarya.</span><span class="typewriter-cursor" aria-hidden="true"></span>
+                        Saya adalah pelajar yang tertarik pada pemrograman web dan desain antarmuka. Saya suka membangun website sederhana menggunakan HTML, CSS, JavaScript, maupun PHP untuk terus belajar dan berkarya.
                     </p>
                     <div class="tag-list">
                         <span class="tag-item">HTML</span>
@@ -250,7 +250,7 @@
             <!-- Ganti foto (src), tag, dan tautan detail sesuai project kamu -->
             <div class="project-grid">
                 <article class="glass-card project-card reveal">
-                    <div class="project-thumb"><img src="picture/Evoting.png" alt="Foto project 1"></div>
+                    <div class="project-thumb"><img src="picture/Evoting.png" alt="Foto project 1" loading="lazy" decoding="async"></div>
                     <h3>E-Voting-OSIS</h3>
                     <div class="project-category">Aplikasi Web</div>
                     <p class="project-desc">
@@ -267,7 +267,7 @@
                 </article>
 
                 <article class="glass-card project-card reveal">
-                    <div class="project-thumb"><img src="picture/Skyguard-IoT.png" alt="Foto project 2"></div>
+                    <div class="project-thumb"><img src="picture/Skyguard-IoT.png" alt="Foto project 2" loading="lazy" decoding="async"></div>
                     <h3>Skyguard-IoT</h3>
                     <div class="project-category">IoT &middot; AI</div>
                     <p class="project-desc">
@@ -297,10 +297,10 @@
 
             <div class="memory-deck-wrap reveal">
                 <div class="memory-deck" id="memoryDeck">
-                    <div class="memory-card pos-0"><img src="picture/coding1.png" alt="Foto memory 1"></div>
-                    <div class="memory-card pos-1"><img src="picture/coding2.JPG" alt="Foto memory 2"></div>
-                    <div class="memory-card pos-2"><img src="picture/coding3.png" alt="Foto memory 3"></div>
-                    <div class="memory-card pos-3"><img src="picture/coding4.jpeg" alt="Foto memory 4"></div>
+                    <div class="memory-card pos-0"><img src="picture/coding1.png" alt="Foto memory 1" loading="lazy" decoding="async"></div>
+                    <div class="memory-card pos-1"><img src="picture/coding2.JPG" alt="Foto memory 2" loading="lazy" decoding="async"></div>
+                    <div class="memory-card pos-2"><img src="picture/coding3.png" alt="Foto memory 3" loading="lazy" decoding="async"></div>
+                    <div class="memory-card pos-3"><img src="picture/coding4.jpeg" alt="Foto memory 4" loading="lazy" decoding="async"></div>
                 </div>
 
                 <button type="button" class="deck-next-btn" id="memoryNextBtn" aria-label="Kartu berikutnya">&rsaquo;</button>
@@ -396,6 +396,6 @@
         </div>
     </footer>
 
-    <script src="script.js?v=5"></script>
+    <script src="script.js?v=6"></script>
 </body>
 </html>

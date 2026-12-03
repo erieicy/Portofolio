@@ -111,7 +111,7 @@ if (sections.length && navLinks.length && 'IntersectionObserver' in window) {
 }
 
 /* =========================================================
-   Animasi muncul saat element masuk layar
+   Animasi ringan saat elemen masuk layar
    ========================================================= */
 const revealEls = document.querySelectorAll('.reveal');
 
@@ -124,32 +124,12 @@ if (revealEls.length) {
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    }, { threshold: 0.1, rootMargin: '0px 0px -24px 0px' });
 
     revealEls.forEach(function (el) { revealObserver.observe(el); });
   } else {
     revealEls.forEach(function (el) { el.classList.add('in-view'); });
   }
-}
-
-/* =========================================================
-   Efek ketik pada bio
-   ========================================================= */
-const typewriterEl = document.getElementById('typewriterText');
-if (typewriterEl && !reduceMotion) {
-  const fullText = typewriterEl.getAttribute('data-text') || typewriterEl.textContent;
-  let index = 0;
-  typewriterEl.textContent = '';
-
-  function stepType() {
-    if (index < fullText.length) {
-      typewriterEl.textContent += fullText.charAt(index);
-      index += 1;
-      setTimeout(stepType, 20);
-    }
-  }
-
-  stepType();
 }
 
 /* =========================================================
